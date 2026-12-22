@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Décrivez votre projet d’impression 3D à l’Atelier d’Ammoria. Formulaire de devis de démonstration, non connecté à un service d’e-mail.">
+  <meta name="theme-color" content="#173f45">
+  <title>Contact & devis — Atelier d’Ammoria</title>
+  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-bar" role="note"><strong>Version de démonstration</strong>Textes et illustrations temporaires, à personnaliser.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Atelier d’Ammoria — Accueil"><img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="50" height="50"><span class="brand-name"><span>Atelier</span><strong>d’Ammoria</strong></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+      <nav class="primary-nav" id="navigation-principale" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="atelier.html">L’Atelier</a><a href="contact.html" aria-current="page">Contact</a><a class="button button-small" href="contact.html">Demander un devis</a></nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Contact & devis</span></nav>
+        <span class="eyebrow">Parlons de votre projet</span>
+        <h1>Quelle idée allons-nous faire naître ?</h1>
+        <p class="lead">Quelques informations suffisent pour commencer. Décrivez votre besoin, même s’il reste à préciser : la faisabilité et les options seront étudiées ensemble.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-notice" role="note"><span class="demo-notice-icon" aria-hidden="true">i</span><strong>Formulaire non connecté</strong><span>Cette version ne transmet ni n’enregistre les messages. Le service d’e-mail, l’adresse destinataire et la politique de confidentialité devront être configurés avant publication.</span></div>
+        <div class="contact-layout">
+          <div class="form-card">
+            <h2>Demande de devis</h2>
+            <p class="form-intro">Les champs marqués d’un <span class="required">*</span> sont nécessaires pour comprendre et répondre à votre demande.</p>
+            <form data-quote-form data-endpoint="" method="post">
+              <div class="form-grid">
+                <div class="field"><label for="nom">Nom <span class="required" aria-hidden="true">*</span></label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="email">E-mail <span class="required" aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+                <div class="field"><label for="service">Type de projet <span class="required" aria-hidden="true">*</span></label><select id="service" name="service" required data-service-select><option value="">Choisir un service</option><option value="impression-prototypage">Impression & prototypage</option><option value="objets-personnalises">Objet personnalisé</option><option value="pieces-reparation">Pièce & réparation</option><option value="conception-3d">Conception 3D</option><option value="autre">Autre projet</option></select></div>
+                <div class="field"><label for="quantite">Quantité envisagée</label><input id="quantite" name="quantite" type="number" min="1" step="1" inputmode="numeric" placeholder="Ex. 1"></div>
+                <div class="field field-full"><label for="message">Description du projet <span class="required" aria-hidden="true">*</span></label><textarea id="message" name="message" required placeholder="Votre idée, son usage, ses dimensions approximatives, vos couleurs ou toute contrainte importante…"></textarea></div>
+                <div class="field"><label for="delai">Délai souhaité</label><select id="delai" name="delai"><option value="">Je ne sais pas encore</option><option value="flexible">Je suis flexible</option><option value="date">J’ai une date précise</option><option value="urgent">C’est relativement urgent</option></select></div>
+                <div class="field"><label for="fichier">Lien vers un fichier ou une référence</label><input id="fichier" name="fichier" type="url" placeholder="https://…"><span class="field-hint">Un lien de partage, sans pièce jointe dans cette version.</span></div>
+                <div class="field field-full"><label class="consent" for="consentement"><input id="consentement" name="consentement" type="checkbox" value="accepte" required><span>J’accepte que ces informations soient utilisées uniquement pour répondre à ma demande. <span class="required" aria-hidden="true">*</span></span></label></div>
+              </div>
+              <div class="form-actions"><button class="button" type="submit" data-submit-button>Préparer ma demande</button><span class="small muted">Aucune donnée n’est envoyée en mode démonstration.</span></div>
+              <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+            </form>
+          </div>
+
+          <aside class="contact-aside" aria-label="Informations pratiques">
+            <div class="contact-card"><h2>Autres informations</h2><p>Les coordonnées définitives seront ajoutées ici. En attendant, le formulaire reste une démonstration visuelle et fonctionnelle côté interface.</p><ul><li><strong>E-mail</strong>Adresse professionnelle à renseigner</li><li><strong>Téléphone</strong>Numéro à ajouter si souhaité</li><li><strong>Réseaux sociaux</strong>Liens à ajouter</li><li><strong>Délai de réponse</strong>À définir</li></ul></div>
+            <div class="contact-card contact-card-sage"><h3>Remise des créations</h3><p>Trois modalités sont prévues :</p><ul><li><strong>Retrait</strong>Adresse et horaires à préciser</li><li><strong>Livraison locale</strong>Zone et conditions à définir</li><li><strong>Expédition</strong>Destinations et tarifs à définir</li></ul></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">Questions fréquentes</span><h2>Avant de nous écrire</h2><p>Des réponses provisoires pour structurer la page. Elles devront être validées selon votre organisation réelle.</p></div></div>
+        <div class="faq-list">
+          <details><summary>Quels fichiers puis-je fournir ?</summary><p>Les formats acceptés restent à préciser. Vous pouvez déjà indiquer dans votre message si vous possédez un modèle 3D, un croquis, des photos ou uniquement une idée.</p></details>
+          <details><summary>Puis-je demander une pièce unique ?</summary><p>Oui, les pièces uniques font partie des projets envisagés. Leur faisabilité dépendra du modèle, des dimensions, de la matière et de l’usage attendu.</p></details>
+          <details><summary>Le devis comprend-il la conception 3D ?</summary><p>La conception peut être proposée séparément ou avec l’impression. Le devis définitif devra distinguer clairement chaque prestation.</p></details>
+          <details><summary>Comment recevrai-je ma création ?</summary><p>Le retrait à l’atelier, la livraison locale et l’expédition sont envisagés. Les zones, horaires, tarifs et conditions restent à préciser.</p></details>
+          <details><summary>Puis-je modifier mon projet après le devis ?</summary><p>Les modalités de modification et leurs éventuelles conséquences sur le délai ou le prix devront être expliquées avant validation de la commande.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-grid">
+      <div><a class="brand" href="index.html" aria-label="Atelier d’Ammoria — Accueil"><img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="50" height="50" loading="lazy"><span class="brand-name"><span>Atelier</span><strong>d’Ammoria</strong></span></a><p class="footer-about">Impression 3D, prototypage et création sur mesure. Ce site est une version de démonstration avec des contenus temporaires.</p></div>
+      <div><h2 class="footer-title">Navigation</h2><ul class="footer-links"><li><a href="services.html">Services</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="atelier.html">L’Atelier</a></li><li><a href="contact.html">Contact & devis</a></li></ul></div>
+      <div><h2 class="footer-title">Informations à compléter</h2><ul class="footer-links"><li>E-mail professionnel à renseigner</li><li>Zone de livraison locale à préciser</li><li>Retrait à l’atelier et expédition</li><li>Coordonnées et mentions légales à ajouter</li></ul></div>
+    </div><div class="footer-bottom"><p>© Atelier d’Ammoria</p><p>Design et contenus de démonstration — aucune commande n’est enregistrée.</p></div></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <title>Illustration temporaire d’une lampe décorative</title>
+  <defs><radialGradient id="l"><stop stop-color="#FFF7D6"/><stop offset="1" stop-color="#E7B296"/></radialGradient></defs>
+  <rect width="600" height="450" rx="24" fill="#E9DDCF"/>
+  <circle cx="300" cy="190" r="150" fill="#F7F3EC" fill-opacity=".55"/>
+  <ellipse cx="300" cy="382" rx="130" ry="24" fill="#173F45" fill-opacity=".12"/>
+  <path d="M300 44v54" stroke="#173F45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M212 112c0-42 38-68 88-68s88 26 88 68l28 130c4 24-48 52-116 52s-120-28-116-52Z" fill="url(#l)" stroke="#173F45" stroke-width="4"/>
+  <g fill="none" stroke="#C8754B" stroke-width="4" stroke-opacity=".65"><path d="M204 142h192M196 174h208M190 206h220M188 238h224"/></g>
+  <path d="M264 292h72l18 70h-108Z" fill="#173F45"/>
+  <path d="M238 362h124l28 22H210Z" fill="#C8754B" stroke="#173F45" stroke-width="4"/>
+  <circle cx="300" cy="266" r="18" fill="#FFF7D6"/>
+  <path d="M126 120v62M95 151h62M464 92v44M442 114h44" stroke="#9AAF9D" stroke-width="5" stroke-linecap="round"/>
+</svg>

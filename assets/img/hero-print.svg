@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560">
+  <title>Illustration temporaire d’une imprimante 3D créant un vase</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#214F55"/>
+      <stop offset="1" stop-color="#102F34"/>
+    </linearGradient>
+    <linearGradient id="vase" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E3A17D"/>
+      <stop offset="1" stop-color="#B85F38"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#071D20" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="640" height="560" rx="34" fill="url(#bg)"/>
+  <g fill="none" stroke="#9AAF9D" stroke-opacity=".12">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640M0 400h640M0 480h640"/>
+    <path d="M80 0v560M160 0v560M240 0v560M320 0v560M400 0v560M480 0v560M560 0v560"/>
+  </g>
+  <circle cx="520" cy="94" r="54" fill="#C8754B" fill-opacity=".14"/>
+  <circle cx="520" cy="94" r="34" fill="none" stroke="#C8754B" stroke-opacity=".5"/>
+  <path d="M502 94h36M520 76v36" stroke="#E7B296" stroke-width="2" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <path d="M142 428 362 350l142 70-224 86Z" fill="#0B2529"/>
+    <path d="m142 428 280 78v28l-280-80Z" fill="#153A40"/>
+    <path d="m422 506 82-86v28l-82 86Z" fill="#0E2C31"/>
+    <path d="m176 142 12 250M448 132l-8 254M176 142l136-64 136 54" fill="none" stroke="#8FA9A5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M184 178h258M180 392h264" fill="none" stroke="#54767A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M202 196 404 140M198 216l206-56" fill="none" stroke="#315A60" stroke-width="4"/>
+    <path d="m214 396 148-66 104 48-150 68Z" fill="#D8D7C8"/>
+    <path d="m214 396 102 50v14l-102-50Z" fill="#9DAFA7"/>
+    <path d="m316 446 150-68v14l-150 68Z" fill="#7E9690"/>
+    <path d="M278 364c-22-38-18-86 8-118 14-18 12-42 4-62h76c-8 20-10 44 4 62 26 32 30 80 8 118-24 20-76 20-100 0Z" fill="url(#vase)"/>
+    <g fill="none" stroke="#7E3E27" stroke-opacity=".48" stroke-width="3">
+      <path d="M272 342c34 14 76 14 110 0M264 320c42 16 90 16 126 0M262 296c42 14 88 14 124 0M264 272c38 12 82 12 116 0M270 248c34 10 70 10 100 0M282 224c26 8 54 8 76 0M290 202c22 6 42 6 60 0M292 184h56"/>
+    </g>
+    <ellipse cx="322" cy="184" rx="28" ry="8" fill="#743A27"/>
+    <ellipse cx="322" cy="184" rx="18" ry="4" fill="#173F45"/>
+    <path d="M284 112h76l-12 28h-52Z" fill="#E7B296"/>
+    <path d="M306 140h28l-8 22h-12Z" fill="#C8754B"/>
+    <path d="M322 162v12" stroke="#F7F3EC" stroke-width="3" stroke-linecap="round"/>
+    <path d="M284 112V92h76v20" fill="none" stroke="#9AAF9D" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="m92 250 42-20 40 20-42 22Z" fill="#9AAF9D"/>
+    <path d="m92 250 40 22v44l-40-22Z" fill="#6F8B78"/>
+    <path d="m132 272 42-22v44l-42 22Z" fill="#A9BBA7"/>
+    <path d="m480 300 34-16 34 16-34 18Z" fill="#C8754B"/>
+    <path d="m480 300 34 18v38l-34-18Z" fill="#9B5132"/>
+    <path d="m514 318 34-18v38l-34 18Z" fill="#DF9871"/>
+  </g>
+  <g fill="#F7F3EC">
+    <circle cx="102" cy="112" r="4"/>
+    <circle cx="126" cy="112" r="4" fill-opacity=".45"/>
+    <circle cx="150" cy="112" r="4" fill-opacity=".2"/>
+  </g>
+</svg>

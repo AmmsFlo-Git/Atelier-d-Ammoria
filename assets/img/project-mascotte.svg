@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <title>Illustration temporaire d’une mascotte personnalisée</title>
+  <rect width="600" height="450" rx="24" fill="#E5DDF0"/>
+  <circle cx="300" cy="224" r="170" fill="#F7F3EC" fill-opacity=".65"/>
+  <ellipse cx="300" cy="392" rx="130" ry="22" fill="#173F45" fill-opacity=".12"/>
+  <path d="M210 176 176 82l78 54M390 176l34-94-78 54" fill="#C8754B" stroke="#173F45" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M190 198c0-80 48-122 110-122s110 42 110 122v58c0 72-48 112-110 112s-110-40-110-112Z" fill="#9AAF9D" stroke="#173F45" stroke-width="5"/>
+  <path d="M218 184c22-50 142-50 164 0v70c-28 54-136 54-164 0Z" fill="#F7F3EC"/>
+  <circle cx="254" cy="202" r="14" fill="#173F45"/><circle cx="346" cy="202" r="14" fill="#173F45"/>
+  <circle cx="258" cy="197" r="4" fill="#F7F3EC"/><circle cx="350" cy="197" r="4" fill="#F7F3EC"/>
+  <path d="m282 234 18 14 18-14M300 248v22m-28 0c18 18 38 18 56 0" fill="none" stroke="#173F45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 334c-42 8-62 26-62 52h264c0-26-20-44-62-52" fill="#C8754B" stroke="#173F45" stroke-width="5"/>
+  <path d="M252 92c28-14 68-14 96 0M210 144c52-28 128-28 180 0M198 292c56 26 148 26 204 0" fill="none" stroke="#173F45" stroke-opacity=".18" stroke-width="3"/>
+  <path d="m104 120 10 22 22 10-22 10-10 22-10-22-22-10 22-10ZM482 268l8 18 18 8-18 8-8 18-8-18-18-8 18-8Z" fill="#C8754B"/>
+</svg>
