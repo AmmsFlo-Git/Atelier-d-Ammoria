@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <title>Illustration temporaire d’un support technique articulé</title>
+  <rect width="600" height="450" rx="24" fill="#DCE5DF"/>
+  <path d="M0 350 600 190v260H0Z" fill="#C7D5CC"/>
+  <ellipse cx="304" cy="366" rx="180" ry="28" fill="#173F45" fill-opacity=".13"/>
+  <path d="M152 326h194l54 28H106Z" fill="#173F45"/>
+  <path d="M152 326v22l154 32 94-26v-22l-94 26Z" fill="#0F3035"/>
+  <path d="m230 318 36-172 58 12-36 172Z" fill="#C8754B" stroke="#173F45" stroke-width="4"/>
+  <path d="m324 158 142-58 24 50-142 58Z" fill="#E3A17D" stroke="#173F45" stroke-width="4"/>
+  <path d="m466 100 58 22-24 50-58-22Z" fill="#9AAF9D" stroke="#173F45" stroke-width="4"/>
+  <circle cx="286" cy="152" r="28" fill="#F7F3EC" stroke="#173F45" stroke-width="5"/>
+  <circle cx="286" cy="152" r="10" fill="#173F45"/>
+  <circle cx="346" cy="174" r="24" fill="#F7F3EC" stroke="#173F45" stroke-width="5"/>
+  <circle cx="346" cy="174" r="8" fill="#173F45"/>
+  <path d="m248 250 58 12M242 278l58 12M236 306l58 12" stroke="#7E3E27" stroke-width="3"/>
+  <path d="M400 112 452 92M410 132l52-20" stroke="#F7F3EC" stroke-opacity=".6" stroke-width="3"/>
+</svg>

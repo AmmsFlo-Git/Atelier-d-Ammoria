@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galerie temporaire de l’Atelier d’Ammoria : découvrez la présentation prévue pour vos impressions 3D et créations sur mesure.">
+  <meta name="theme-color" content="#173f45">
+  <title>Réalisations — Atelier d’Ammoria</title>
+  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="demo-bar" role="note"><strong>Version de démonstration</strong>Textes et illustrations temporaires, à personnaliser.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Atelier d’Ammoria — Accueil"><img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="50" height="50"><span class="brand-name"><span>Atelier</span><strong>d’Ammoria</strong></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
+      <nav class="primary-nav" id="navigation-principale" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="realisations.html" aria-current="page">Réalisations</a><a href="atelier.html">L’Atelier</a><a href="contact.html">Contact</a><a class="button button-small" href="contact.html">Demander un devis</a></nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Réalisations</span></nav>
+        <span class="eyebrow">Galerie de l’atelier</span>
+        <h1>Des objets, des usages, des histoires</h1>
+        <p class="lead">Cette galerie présentera vos créations sous différents angles : prototype, décoration, pièce technique ou projet entièrement personnalisé.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-notice" role="note"><span class="demo-notice-icon" aria-hidden="true">i</span><strong>Illustrations fictives</strong><span>Les six visuels et les noms de projets ci-dessous sont temporaires. Ils ne représentent pas des commandes ou des réalisations clients.</span></div>
+        <div class="filter-bar">
+          <div class="filters" role="group" aria-label="Filtrer les illustrations par catégorie">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Tout voir</button>
+            <button class="filter-button" type="button" data-filter="prototypage" aria-pressed="false">Prototypage</button>
+            <button class="filter-button" type="button" data-filter="decoration" aria-pressed="false">Décoration</button>
+            <button class="filter-button" type="button" data-filter="technique" aria-pressed="false">Technique</button>
+            <button class="filter-button" type="button" data-filter="personnalise" aria-pressed="false">Personnalisé</button>
+          </div>
+          <p class="filter-count" role="status" aria-live="polite" data-filter-count>6 illustrations affichées</p>
+        </div>
+
+        <div class="gallery-grid" data-gallery>
+          <article class="project-card" data-category="prototypage technique">
+            <div class="project-media"><img src="assets/img/project-boitier.svg" alt="Illustration temporaire d’un boîtier technique" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Prototypage · Technique</span><h3>Boîtier « Frame »</h3><p>Exemple de fiche pour présenter le besoin, les contraintes et les choix de conception.</p></div>
+          </article>
+          <article class="project-card" data-category="decoration personnalise">
+            <div class="project-media"><img src="assets/img/project-lampe.svg" alt="Illustration temporaire d’une lampe décorative" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Décoration · Personnalisé</span><h3>Lampe « Halo »</h3><p>Exemple de fiche pour raconter une création et montrer ses détails de finition.</p></div>
+          </article>
+          <article class="project-card" data-category="technique">
+            <div class="project-media"><img src="assets/img/project-support.svg" alt="Illustration temporaire d’un support articulé" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Pièce technique</span><h3>Support « Pivot »</h3><p>Exemple de présentation d’un accessoire adapté à un besoin précis.</p></div>
+          </article>
+          <article class="project-card" data-category="decoration">
+            <div class="project-media"><img src="assets/img/project-vase.svg" alt="Illustration temporaire d’un vase aux formes superposées" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Décoration</span><h3>Vase « Strates »</h3><p>Exemple de mise en valeur des formes, des textures et des couches d’impression.</p></div>
+          </article>
+          <article class="project-card" data-category="personnalise decoration">
+            <div class="project-media"><img src="assets/img/project-mascotte.svg" alt="Illustration temporaire d’une mascotte personnalisée" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Cadeau · Personnalisé</span><h3>Mascotte « Pixel »</h3><p>Exemple de fiche pour un objet créé autour d’un univers ou d’une attention particulière.</p></div>
+          </article>
+          <article class="project-card" data-category="personnalise prototypage">
+            <div class="project-media"><img src="assets/img/project-organisateur.svg" alt="Illustration temporaire d’un organisateur modulaire" width="600" height="450"><span class="image-label">Projet fictif</span></div>
+            <div class="project-content"><span class="project-tag">Sur mesure · Prototype</span><h3>Range-tout « Modulo »</h3><p>Exemple de présentation d’un objet utile, modulaire et adapté à son environnement.</p></div>
+          </article>
+        </div>
+        <p class="gallery-empty" data-gallery-empty hidden>Aucune illustration ne correspond à cette catégorie.</p>
+      </div>
+    </section>
+
+    <section class="section section-paper">
+      <div class="container split-feature">
+        <div><span class="eyebrow">Votre projet</span><h2>La prochaine réalisation pourrait être la vôtre</h2><p class="lead">Pour enrichir cette galerie, remplacez chaque illustration par une photo réelle, puis ajoutez le contexte, la matière, les dimensions et les choix de fabrication.</p><ul class="check-list"><li>Une photo principale nette et lumineuse</li><li>Un ou plusieurs détails de finition</li><li>Un texte court sur le besoin et la solution</li><li>Une autorisation si le projet concerne un client</li></ul></div>
+        <div class="feature-panel"><span class="eyebrow eyebrow-light">Conseil éditorial</span><h3>Montrer l’objet, mais aussi son histoire.</h3><p>Une réalisation devient plus parlante lorsqu’on comprend le problème de départ, les essais réalisés et la solution finalement choisie.</p><ul class="feature-list"><li>Le besoin</li><li>Le processus</li><li>Le résultat</li></ul></div>
+      </div>
+    </section>
+
+    <section class="cta-band"><div class="container cta-inner"><div><span class="eyebrow eyebrow-light">À vous de créer</span><h2>Une idée à transformer en objet ?</h2><p>Décrivez votre projet et les informations déjà disponibles. Le devis permettra d’en évaluer la faisabilité.</p></div><a class="button button-light" href="contact.html">Proposer un projet</a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-grid">
+      <div><a class="brand" href="index.html" aria-label="Atelier d’Ammoria — Accueil"><img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="50" height="50" loading="lazy"><span class="brand-name"><span>Atelier</span><strong>d’Ammoria</strong></span></a><p class="footer-about">Impression 3D, prototypage et création sur mesure. Ce site est une version de démonstration avec des contenus temporaires.</p></div>
+      <div><h2 class="footer-title">Navigation</h2><ul class="footer-links"><li><a href="services.html">Services</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="atelier.html">L’Atelier</a></li><li><a href="contact.html">Contact & devis</a></li></ul></div>
+      <div><h2 class="footer-title">Informations à compléter</h2><ul class="footer-links"><li>E-mail professionnel à renseigner</li><li>Zone de livraison locale à préciser</li><li>Retrait à l’atelier et expédition</li><li>Coordonnées et mentions légales à ajouter</li></ul></div>
+    </div><div class="footer-bottom"><p>© Atelier d’Ammoria</p><p>Design et contenus de démonstration — aucune commande n’est enregistrée.</p></div></div>
+  </footer>
+</body>
+</html>

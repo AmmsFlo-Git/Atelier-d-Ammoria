@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <title>Illustration temporaire d’un boîtier technique imprimé en 3D</title>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8E3D8"/><stop offset="1" stop-color="#C8D4C8"/></linearGradient></defs>
+  <rect width="600" height="450" rx="24" fill="url(#b)"/>
+  <g stroke="#173F45" stroke-opacity=".07"><path d="M0 90h600M0 180h600M0 270h600M0 360h600M100 0v450M200 0v450M300 0v450M400 0v450M500 0v450"/></g>
+  <ellipse cx="302" cy="356" rx="170" ry="32" fill="#173F45" fill-opacity=".12"/>
+  <path d="m152 190 152-74 152 74-152 78Z" fill="#F7F3EC" stroke="#173F45" stroke-width="4"/>
+  <path d="m152 190 152 78v112l-152-76Z" fill="#9AAF9D" stroke="#173F45" stroke-width="4"/>
+  <path d="m304 268 152-78v112l-152 78Z" fill="#C8754B" stroke="#173F45" stroke-width="4"/>
+  <path d="m184 187 120-58 120 58-120 60Z" fill="#173F45"/>
+  <path d="m224 187 80-38 80 38-80 40Z" fill="#315A60"/>
+  <g fill="#F7F3EC"><circle cx="264" cy="186" r="7"/><circle cx="300" cy="166" r="7"/><circle cx="336" cy="186" r="7"/></g>
+  <path d="M178 236v74l100 52M330 294v74l100-52" fill="none" stroke="#F7F3EC" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M178 252v74M194 262v74M410 254v74M394 264v74" stroke="#173F45" stroke-opacity=".22" stroke-width="3"/>
+</svg>
