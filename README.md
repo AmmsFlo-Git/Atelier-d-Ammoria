@@ -71,6 +71,11 @@ Le JavaScript gère le menu mobile, les filtres de la galerie, la présélection
 
 ```bash
 node --check assets/js/main.js
+python3 .github/scripts/validate_site.py
 ```
+
+Le script de validation utilise uniquement la bibliothèque standard Python. Il contrôle les pages, les liens, les ancres, les labels, les SVG et les URLs de présélection, puis sert les ressources sur une interface locale éphémère pour vérifier leurs réponses HTTP.
+
+Le workflow `.github/workflows/ci.yml` exécute ces contrôles sur chaque push et chaque pull request, avec des permissions GitHub limitées à la lecture du dépôt.
 
 Le site peut être publié sur n’importe quel hébergement de fichiers statiques. Le formulaire nécessitera en plus le service externe configuré ci-dessus.
